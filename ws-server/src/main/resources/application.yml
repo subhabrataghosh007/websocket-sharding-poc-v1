@@ -1,0 +1,8 @@
+server:
+  port: 8081
+
+wsdemo:
+  server:
+    id: server1
+    index: 0
+    count: 3

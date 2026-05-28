@@ -1,0 +1,8 @@
+server:
+  port: 8080
+
+wsdemo:
+  servers:
+    count: 3
+    base-host: localhost
+    base-port: 8081   # server1=8081, server2=8082, server3=8083
